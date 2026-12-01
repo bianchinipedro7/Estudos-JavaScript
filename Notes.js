@@ -723,7 +723,7 @@ textoLimpo.split(' ').length;
 
 // CLASSES 
 
-//Introdução: as classes em JS foram introduzidas no ECMAScript 2015 e trouxeram uma forma mais clara e orientadaa objetos para criar e trabalhar com objetos. Embora o JS seja fundalmentamente baseado em protótipos, as classes oferecem uma sintaxe mais familiar para programadores vindos de outras linguagens orientadas a objetos.
+//Introdução: as classes em JS foram introduzidas no ECMAScript 2015 e trouxeram uma forma mais clara e orientada a objetos para criar e trabalhar com objetos. Embora o JS seja fundalmentamente baseado em protótipos, as classes oferecem uma sintaxe mais familiar para programadores vindos de outras linguagens orientadas a objetos.
 
 // O que são Classes? 
 // Uma classe em JS é um template para criar objetos . Ela encapsula dados e comportamentos que definem um tipo de objeto. Em outras palavras, uma classe não é o objeto em si, mas sim uma forma de criar objetos 
@@ -800,7 +800,7 @@ class ClassName {
 
 class User {
     constructor(name, email, anoNascimento) {
-        this.name = name;
+        this.nome = name;
         this.email = email;
         this.anoNascimento = anoNascimento;
     }

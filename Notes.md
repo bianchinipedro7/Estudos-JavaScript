@@ -178,7 +178,7 @@ console.log(cores.length); // 3
 const fruits = ['orange', 'grape', 'lemon'];
 ```
 
-Adicionando elementos
+Adicionando elementos  
 
 ```js
 frutas.push('apple'); //adiciona elemento no final da lista
